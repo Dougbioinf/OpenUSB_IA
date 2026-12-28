@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="docs/media_1797096717242_04124095.png" alt="Texto alternativo" width="200">
+  <img src="public/assets/openusb_logo.png" alt="Texto alternativo" width="200">
 </p>
 
 # OpenUSB_IA
