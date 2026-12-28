@@ -6,3 +6,10 @@ coverage/
 *.log
 .env*
 !.env.example
+dist-launcher/
+interface/
+models/
+runtime/
+dados/
+*.exe
+*.gguf
