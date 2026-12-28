@@ -8,8 +8,8 @@ OpenUSB IA, um assistente de inteligência artificial portátil, privado e 100% 
 
 Principais funcionalidades:
 
-- Funcionamento offline: utiliza IA local, sem internet.
-- Leitura de documentos: carrega PDFs e outros formatos.
+- O chat funciona offline: utiliza IA local, sem internet.
+- Anexos de texto: TXT, MD, CSV, JSON e código.
 - Comandos de voz: permite falar e ouvir respostas.
 - Modelos substituíveis: permite trocar o modelo de IA.
 - Pesquisa na Web: busca informações na internet.
